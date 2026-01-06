@@ -13,4 +13,4 @@ RUN pip install -r requirements.txt
 EXPOSE 5000
 
 # 5. Run the script
-CMD ["python", "test.py"]
+CMD ["python","app.py"]
